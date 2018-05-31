@@ -19,6 +19,14 @@ const networks = {
 }
 ```
 
+Inside `CrowdsaleConfig` const set value of `networkID` to `networks.ganache` like this
+```
+export const CrowdsaleConfig = {
+  networkID: networks.ganache,
+  showHeaderAndFooterInIframe: true
+};
+```
+
 3. A Registry contract needs to be created inside your ganache (or any blockchain network you are using for that matter). Run the following in terminal :
 `npm run deployRegistry`
 
